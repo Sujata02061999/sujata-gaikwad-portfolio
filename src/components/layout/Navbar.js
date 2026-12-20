@@ -32,7 +32,15 @@ function Navbar({ theme, toggleTheme }) {
           aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
           title="Toggle theme"
         >
-          {theme === "dark" ? "☀️" : "🌙"}
+          <img
+            src={
+              theme === "dark"
+                ? `${process.env.PUBLIC_URL}/icons/light.svg`
+                : `${process.env.PUBLIC_URL}/icons/dark.svg`
+            }
+            alt=""
+            aria-hidden="true"
+          />
         </button>
       </div>
     </nav>

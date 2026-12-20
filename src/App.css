@@ -2,12 +2,10 @@
   --bg-primary: #0b0f19;
   --bg-secondary: #111827;
   --bg-card: #151c2c;
-
   --text-primary: #f8fafc;
   --text-secondary: #a1a1aa;
-
   --border-color: rgba(255, 255, 255, 0.1);
-
+  --icon-filter: invert(1);
   min-height: 100vh;
   overflow: hidden;
   background-color: var(--bg-primary);
@@ -19,10 +17,10 @@
   --bg-primary: #f8fafc;
   --bg-secondary: #eef2ff;
   --bg-card: #ffffff;
-
   --text-primary: #111827;
   --text-secondary: #64748b;
-
+  --text-primary-nav:  #f1f5f9;
   --border-color: rgba(15, 23, 42, 0.12);
   --shadow: 8px 8px 8px rgba(15, 23, 42, 0.4);
+  --icon-filter: invert(0);
 }

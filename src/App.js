@@ -1,13 +1,10 @@
 import Navbar from "./components/layout/Navbar";
-
+import Hero from "./components/sections/Hero";
 function App() {
   return (
     <div className="App">
       <Navbar />
-      <section id="home">
-        <h1>Sujata Gaikwad</h1>
-        <p>Software Developer | React.js Developer</p>
-      </section>
+      <Hero />
     </div>
   );
 }

@@ -92,7 +92,15 @@ function Projects() {
               rel="noopener noreferrer"
               className="project-link"
             >
-              Live Demo <span aria-hidden="true">↗</span>
+              Live Demo
+              <span aria-hidden="true">
+                <img
+                  src={`${process.env.PUBLIC_URL}/icons/external-link.svg`}
+                  alt=""
+                  aria-hidden="true"
+                  className="external-link-icon"
+                />
+              </span>
             </a>
           )}
 
@@ -103,7 +111,15 @@ function Projects() {
               rel="noopener noreferrer"
               className="project-link"
             >
-              Github Repo <span aria-hidden="true">↗</span>
+              Github Repo
+              <span aria-hidden="true">
+                <img
+                  src={`${process.env.PUBLIC_URL}/icons/external-link.svg`}
+                  alt=""
+                  aria-hidden="true"
+                  className="external-link-icon"
+                />
+              </span>
             </a>
           )}
         </div>

@@ -19,8 +19,16 @@
   --bg-card: #ffffff;
   --text-primary: #111827;
   --text-secondary: #64748b;
-  --text-primary-nav:  #f1f5f9;
+  --text-primary-nav: #f1f5f9;
   --border-color: rgba(15, 23, 42, 0.12);
   --shadow: 8px 8px 8px rgba(15, 23, 42, 0.4);
   --icon-filter: invert(0);
+}
+
+.external-link-icon {
+  width: 15px;
+  height: 15px;
+  display: inline-block;
+  vertical-align: middle;
+  color: var(--accent-primary);
 }

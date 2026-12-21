@@ -103,6 +103,12 @@
     font-size: 12px;
 }
 
+.hero-tech span:hover {
+    color: var(--text-primary);
+    border-color: var(--accent-primary);
+    background: rgba(139, 92, 246, 0.1);
+}
+
 .hero-visual {
     display: flex;
     align-items: center;

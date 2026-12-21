@@ -2,6 +2,7 @@ import { useState } from "react";
 import Navbar from "./components/layout/Navbar";
 import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
+import Skills from "./components/sections/Skills";
 import "./App.css";
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
       <Navbar theme={theme} toggleTheme={toggleTheme} />
       <Hero />
       <About />
+      <Skills />
     </div>
   );
 }

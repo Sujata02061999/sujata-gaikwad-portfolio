@@ -4,6 +4,7 @@ import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
 import Skills from "./components/sections/Skills";
 import "./App.css";
+import Projects from "./components/sections/Projects";
 
 function App() {
   const [theme, setTheme] = useState("dark");
@@ -18,6 +19,7 @@ function App() {
       <Hero />
       <About />
       <Skills />
+      <Projects />
     </div>
   );
 }

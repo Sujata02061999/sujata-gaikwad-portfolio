@@ -1,0 +1,114 @@
+.projects {
+    background: var(--bg-secondary);
+}
+
+.projects-container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+.projects-intro {
+    color: var(--text-secondary);
+    margin-top: 14px;
+}
+
+.project-group {
+    margin-top: 45px;
+}
+
+.project-group-title {
+    font-size: 21px;
+    margin-bottom: 22px;
+    color: var(--text-primary);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent-primary);
+}
+
+.project-category {
+    color: var(--accent-primary);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.project-card h3 {
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+.project-description {
+    color: var(--text-secondary);
+    margin-bottom: 22px;
+    line-height: 1.7;
+}
+
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.project-technologies span {
+    padding: 7px 12px;
+    font-size: 12px;
+    color: var(--text-secondary);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+}
+
+.project-actions {
+    margin-top: auto;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--accent-primary);
+    font-weight: 600;
+    font-size: 14px;
+    margin-right: 8px;
+    transition: gap 0.3s ease;
+}
+
+.project-link:hover {
+    gap: 13px;
+}
+
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .project-card,
+    .project-link {
+        transition: none;
+    }
+}

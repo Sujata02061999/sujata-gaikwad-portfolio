@@ -68,9 +68,20 @@
     text-decoration: underline;
 }
 
+@media (max-width: 480px) {
+    .contact-card {
+        padding: 20px;
+    }
+}
+
 @media (max-width: 768px) {
     .contact-grid {
         grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .contact-card {
+        width: 100%;
     }
 }
 

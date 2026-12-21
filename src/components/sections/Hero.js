@@ -27,6 +27,13 @@ function Hero() {
             <a href="#contact" className="btn btn-outline">
               Contact Me
             </a>
+            <a
+              href={`${process.env.PUBLIC_URL}/resume/Sujata_Gaikwad_Resume.pdf`}
+              className="btn btn-outline"
+              download="Sujata_Gaikwad_Resume.pdf"
+            >
+              Download Resume
+            </a>
           </div>
 
           <div className="hero-tech">

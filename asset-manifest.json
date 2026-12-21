@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sujata-gaikwad-portfolio/static/css/main.26f62c12.css",
+    "main.js": "/sujata-gaikwad-portfolio/static/js/main.de416b6a.js",
+    "index.html": "/sujata-gaikwad-portfolio/index.html",
+    "main.26f62c12.css.map": "/sujata-gaikwad-portfolio/static/css/main.26f62c12.css.map",
+    "main.de416b6a.js.map": "/sujata-gaikwad-portfolio/static/js/main.de416b6a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.26f62c12.css",
+    "static/js/main.de416b6a.js"
+  ]
+}

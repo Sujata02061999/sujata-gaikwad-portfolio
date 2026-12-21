@@ -6,6 +6,7 @@ import Skills from "./components/sections/Skills";
 import Projects from "./components/sections/Projects";
 import Contact from "./components/sections/Contact";
 import "./App.css";
+import Footer from "./components/sections/Footer";
 
 function App() {
   const [theme, setTheme] = useState("dark");
@@ -22,6 +23,7 @@ function App() {
       <Skills />
       <Projects />
       <Contact />
+      <Footer />
     </div>
   );
 }

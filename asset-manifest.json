@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/sujata-gaikwad-portfolio/static/css/main.26f62c12.css",
-    "main.js": "/sujata-gaikwad-portfolio/static/js/main.de416b6a.js",
+    "main.css": "/sujata-gaikwad-portfolio/static/css/main.ba8c4acd.css",
+    "main.js": "/sujata-gaikwad-portfolio/static/js/main.8b8388d3.js",
     "index.html": "/sujata-gaikwad-portfolio/index.html",
-    "main.26f62c12.css.map": "/sujata-gaikwad-portfolio/static/css/main.26f62c12.css.map",
-    "main.de416b6a.js.map": "/sujata-gaikwad-portfolio/static/js/main.de416b6a.js.map"
+    "main.ba8c4acd.css.map": "/sujata-gaikwad-portfolio/static/css/main.ba8c4acd.css.map",
+    "main.8b8388d3.js.map": "/sujata-gaikwad-portfolio/static/js/main.8b8388d3.js.map"
   },
   "entrypoints": [
-    "static/css/main.26f62c12.css",
-    "static/js/main.de416b6a.js"
+    "static/css/main.ba8c4acd.css",
+    "static/js/main.8b8388d3.js"
   ]
 }

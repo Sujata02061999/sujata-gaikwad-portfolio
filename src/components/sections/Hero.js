@@ -20,7 +20,7 @@ function Hero() {
             database operations.
           </p>
           <div className="hero-buttons">
-            <a href="#projects" className="btn btn-primary">
+            <a href="#projects" className="btn btn-outline">
               View Projects
             </a>
 
@@ -29,7 +29,7 @@ function Hero() {
             </a>
             <a
               href={`${process.env.PUBLIC_URL}/resume/Sujata_Gaikwad_Resume.pdf`}
-              className="btn btn-outline"
+              className="btn btn-primary"
               download="Sujata_Gaikwad_Resume.pdf"
             >
               Download Resume
